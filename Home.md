@@ -4,7 +4,7 @@ Interstellar Flikr is a Flikr clone app where users can view, comment, and creat
 
 # 1. New account creation, log in, and log out
 * Users can create accounts and log in
-* Users cannot make a new question or comment on an existing question without logging in
+* Users cannot make albums or comment on photos unless they are logged in
 
 
 # 2. Photos
